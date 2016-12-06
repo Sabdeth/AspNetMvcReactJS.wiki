@@ -1,0 +1,1 @@
+A sample MVC project that implements ReactJS.NET 
